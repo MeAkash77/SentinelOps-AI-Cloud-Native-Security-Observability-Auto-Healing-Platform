@@ -668,7 +668,7 @@ The two systems serve different collaboration models. Choose based on your use c
 ### Install
 
 ```bash
-git clone https://github.com/hoangsonww/AI-Agents-Orchestrator.git
+git clone https://github.com/MeAkash77/SentinelOps-AI-Cloud-Native-Security-Observability-Auto-Healing-Platform
 cd AI-Agents-Orchestrator
 
 python3 -m venv venv
@@ -1292,21 +1292,14 @@ For security issues, please email hoangson091104@gmail.com. Do not open public i
 ## License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
-
-## Support
-
-- **Maintainer**: [@hoangsonww](https://github.com/hoangsonww)
-- **Issues**: [GitHub Issues](https://github.com/hoangsonww/AI-Agents-Orchestrator/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/hoangsonww/AI-Agents-Orchestrator/discussions)
-
 ---
 
 <div align="center">
 
-**Made with care and love by [Son Nguyen](https://github.com/hoangsonww) for the AI development community 🤖**
+**Made with care and love by [Akash](https://github.com/MeAkash77/SentinelOps-AI-Cloud-Native-Security-Observability-Auto-Healing-Platform) for the AI development community 🤖**
 
 [Back to Top](#ai-coding-tools-orchestrator-and-agentic-team-runtime)
 
-> **Easter egg:** Go to our [wiki page](https://hoangsonww.github.io/AI-Agents-Orchestrator/) and enter Konami code (↑ ↑ ↓ ↓ ← → ← → B A) for a surprise!
+> **Easter egg:** Go to our [wiki page](https://github.com/MeAkash77/SentinelOps-AI-Cloud-Native-Security-Observability-Auto-Healing-Platform) and enter Konami code (↑ ↑ ↓ ↓ ← → ← → B A) for a surprise!
 
 </div>
