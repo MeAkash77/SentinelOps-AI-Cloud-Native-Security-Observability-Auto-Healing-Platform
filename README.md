@@ -1,4 +1,5 @@
 # AI Coding Tools Orchestrator and Agentic Team Runtime
+<img width="947" height="439" alt="Image" src="https://github.com/user-attachments/assets/7c099619-d38a-4184-858c-995eeaf47d80" />
 
 ![Claude](https://img.shields.io/badge/Claude-Anthropic-D97706?logo=anthropic&logoColor=white)
 ![OpenAI Codex](https://img.shields.io/badge/Codex-OpenAI-412991?logo=openai&logoColor=white)
